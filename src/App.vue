@@ -15,7 +15,7 @@ import { onMounted } from 'vue'
 
 const taskStore = useTaskStore()
 onMounted(() => {
-  taskStore.loadFromLocalStorage()
+  taskStore.localFromStorage()
 })
 </script>
 <style scoped></style>
